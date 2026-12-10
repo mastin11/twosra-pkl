@@ -1,0 +1,12 @@
+Kredensial Default Hasil Seeder:
+
+Admin: admin@smkn2sragen.sch.id / smkn2sragen
+Koordinator: NIP (contoh 198003122006041001) / smkn2sragen
+198207152008011003
+197805202003121004
+
+197911042005012002 TITL
+Guru Pembimbing: NIP (contoh 198604222011011007) / smkn2sragen
+Pembimbing DUDI: No. WA PIC (contoh 081234560001) / dudi1234
+Siswa: NISN (contoh 0084120001) / 0084120001 
+Siswa : NISN (contoh 0084120002) / 0084120002
