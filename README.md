@@ -330,4 +330,5 @@ npm run build   # menjalankan vue-tsc lalu vite build
 
 ---
 
-Dikembangkan untuk kebutuhan PKL **SMKN 2 Sragen**.
+Dikembangkan untuk kebutuhan PKL **SMKN 2 Sragen**.#   t w o s r a - p k l  
+ 
