@@ -36,9 +36,11 @@ const activeMenu = useUrlParam<string>('menu', 'siswa', ['siswa', 'visit']);
 const showVisitModal = ref(false);
 const previewIzin = ref<any | null>(null);
 
-useEcho(`guru.${props.guru.id}`, ['PresensiRecorded', 'IzinUpdated'], () => {
-    router.reload({ only: ['plotings', 'pendingIzin'] });
-});
+if (import.meta.env.VITE_REVERB_APP_KEY) {
+    useEcho(`guru.${props.guru.id}`, ['PresensiRecorded', 'IzinUpdated'], () => {
+        router.reload({ only: ['plotings', 'pendingIzin'] });
+    });
+}
 
 // Search, Filter & Pagination for Siswa Bimbingan
 const siswaSearch = ref('');
@@ -140,7 +142,7 @@ const menuItems = computed(() => [
                 <div class="flex flex-col justify-between gap-4 rounded-2xl border border-emerald-900/60 bg-forest-900 p-5 text-white shadow-sm md:col-span-5 dark:bg-emerald-950">
                     <div>
                         <span class="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/30 bg-emerald-400/20 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-300">
-                            Pembimbing Lapangan Sekolah
+                            Pembimbing Sekolah
                         </span>
                         <h3 class="mt-2.5 text-xl font-bold">{{ guru.nama_lengkap }}</h3>
                         <p class="mt-0.5 text-xs text-emerald-200/80">NIP: {{ guru.nip ?? '-' }}</p>

@@ -26,9 +26,11 @@ const selectedPlotingId = ref<number>(props.plotings[0]?.id ?? 0);
 const previewJurnal = ref<any | null>(null);
 const previewIzin = ref<any | null>(null);
 
-useEcho(`dudi.${props.dudi.id}`, ['PresensiRecorded', 'IzinUpdated'], () => {
-    router.reload({ only: ['plotings', 'pendingIzin'] });
-});
+if (import.meta.env.VITE_REVERB_APP_KEY) {
+    useEcho(`dudi.${props.dudi.id}`, ['PresensiRecorded', 'IzinUpdated'], () => {
+        router.reload({ only: ['plotings', 'pendingIzin'] });
+    });
+}
 
 const filterDate = () => {
     router.get(route('dudi.monitoring'), { tanggal: selectedDate.value }, { preserveState: true });

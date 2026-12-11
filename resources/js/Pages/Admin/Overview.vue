@@ -706,7 +706,7 @@ const statusBadgeCls = (status: string) => {
                         <div class="flex flex-col justify-between rounded-2xl border border-[#E2EBE5] bg-white p-5 shadow-sm xl:col-span-8 dark:border-slate-800 dark:bg-slate-900">
                             <div class="flex flex-wrap items-start justify-between gap-3">
                                 <div>
-                                    <h3 class="text-sm font-bold">Perbandingan Kehadiran &amp; Keterisian Jurnal ({{ jurusanList.length }} Jurusan)</h3>
+                                    <h3 class="text-sm font-bold">Grafik Kehadiran &amp; Keterisian Jurnal ({{ jurusanList.length }} Jurusan)</h3>
                                 </div>
                                 <div class="flex items-center gap-4 text-[11px] font-semibold text-slate-600 dark:text-slate-300">
                                     <span class="inline-flex items-center gap-1.5">
