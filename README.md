@@ -74,11 +74,11 @@ Fokus desain aplikasi:
 
 ### 5. Siswa
 
-- **Presensi masuk & pulang berbasis geofencing GPS** menggunakan Haversine distance, tanpa selfie.
+- **Presensi masuk & pulang berbasis geofencing GPS**.
 - Konfirmasi **pulang cepat** dengan alasan yang tercatat.
-- **Jurnal harian** berisi judul pekerjaan, uraian, dan satu foto dokumentasi yang dikompres otomatis di ponsel.
+- **Jurnal harian** berisi judul pekerjaan, uraian, dan satu foto dokumentasi.
 - **Pengajuan izin/sakit** untuk rentang tanggal dengan lampiran bukti.
-- Rekap kehadiran pribadi dan unduh sertifikat digital (alumni).
+- Rekap kehadiran pribadi dan unduh sertifikat digital.
 
 ---
 
@@ -330,5 +330,4 @@ npm run build   # menjalankan vue-tsc lalu vite build
 
 ---
 
-Dikembangkan untuk kebutuhan PKL **SMKN 2 Sragen**.#   t w o s r a - p k l  
- 
+Dikembangkan untuk kebutuhan PKL **SMKN 2 Sragen**.
